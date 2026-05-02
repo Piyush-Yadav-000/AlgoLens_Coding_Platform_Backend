@@ -20,4 +20,7 @@ public class ProblemDetailResponse {
     private Long totalTestCases;
     private Long publicTestCases;
     private Double acceptanceRate;
+
+    private String examplesJson;
+    private String constraints;
 }

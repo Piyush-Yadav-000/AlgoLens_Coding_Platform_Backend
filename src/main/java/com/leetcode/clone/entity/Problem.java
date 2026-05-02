@@ -19,6 +19,12 @@ public class Problem {
     @Column(columnDefinition = "TEXT")
     private String starterCode; // Pre-filled function template
 
+    @Column(columnDefinition = "TEXT")
+    private String examplesJson;   // [{ "input": "...", "output": "...", "explanation": "..." }]
+
+    @Column(columnDefinition = "TEXT")
+    private String constraints;
+
     private Boolean solved = false;
     // ✅ ADD THESE FIELDS:
     @Column(name = "acceptance_rate")
