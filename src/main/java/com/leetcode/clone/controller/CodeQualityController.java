@@ -13,6 +13,7 @@ import org.springframework.web.bind.annotation.*;
 @CrossOrigin(origins = "http://localhost:5173")
 public class CodeQualityController {
 
+
     private final CodeQualityService codeQualityService;
 
     @PostMapping("/score")
