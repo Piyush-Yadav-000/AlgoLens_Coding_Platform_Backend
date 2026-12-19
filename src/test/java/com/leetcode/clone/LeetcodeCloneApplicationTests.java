@@ -5,7 +5,7 @@ import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
 class LeetcodeCloneApplicationTests {
-
+	
 	@Test
 	void contextLoads() {
 	}
